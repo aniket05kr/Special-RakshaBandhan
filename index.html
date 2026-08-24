@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- =========================================
+       META
+  ========================================= -->
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+  >
+
+  <title>Happy Raksha Bandhan ❤️</title>
+
+
+  <!-- =========================================
+       GOOGLE FONTS
+  ========================================= -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Dancing+Script:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+
+  <!-- =========================================
+       MAIN STYLESHEET
+  ========================================= -->
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+  <!-- =========================================
+       MAIN APP
+  ========================================= -->
+
+  <main id="app">
+
+
+    <!-- =========================================
+         INTRO SCREEN
+    ========================================= -->
+
+    <section
+      class="screen intro active"
+      id="intro"
+    >
+
+      <div class="corner-flower flower-left">
+        ✿
+      </div>
+
+      <div class="corner-flower flower-right">
+        🌸
+      </div>
+
+      <div class="rakhi">
+        🪷
+      </div>
+
+
+      <!-- INTRO PORTRAIT -->
+
+      <div class="portrait-wrap">
+
+        <img
+          src="images/sibling-main.jpg"
+          alt="Sibling photo"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"
+        >
+
+        <div class="photo-placeholder">
+          📷
+        </div>
+
+      </div>
+
+
+      <!-- INTRO TEXT -->
+
+      <p class="hey">
+        HELLO,
+      </p>
+
+      <h1 class="name">
+        MERI PYARI BEHEN <span>♡</span>
+      </h1>
+
+
+      <!-- RAKSHA BANDHAN TITLE -->
+
+      <div class="title-rakhi">
+
+        <small>
+          HAPPY
+        </small>
+
+        <strong>
+          RAKSHA<br>
+          <em>BANDHAN</em>
+        </strong>
+
+        <span>
+          ♡
+        </span>
+
+      </div>
+
+
+      <!-- INTRO MESSAGE -->
+
+      <p class="intro-line">
+        I made something special<br>
+        just for you... ♡
+      </p>
+
+
+      <!-- MUSIC -->
+
+      <button
+        class="music-pill"
+        id="musicBtn"
+      >
+        ♫ &nbsp; This song reminded me of you. Play it.
+      </button>
+
+      <audio
+        id="bgMusic"
+        loop
+        src="images/song.mp3"
+      ></audio>
+
+
+      <!-- START BUTTON -->
+
+      <button
+        class="primary-btn"
+        data-next="video"
+      >
+        LET'S BEGIN ♡
+      </button>
+
+    </section>
+
+
+    <!-- =========================================
+         VIDEO SECTION
+    ========================================= -->
+
+    <section
+      class="screen video-section"
+      id="video"
+    >
+
+      <!-- VIDEO DECORATION -->
+
+      <div class="video-decor video-decor-left">
+        ✿
+      </div>
+
+      <div class="video-decor video-decor-right">
+        ✿
+      </div>
+
+
+      <div class="video-content">
+
+
+        <!-- VIDEO HEADER -->
+
+        <p class="video-kicker">
+          A LITTLE SOMETHING FOR YOU
+        </p>
+
+        <h2 class="video-heading">
+          Some feelings are<br>
+          <em>better in a video.</em> ♡
+        </h2>
+
+
+        <!-- DIVIDER -->
+
+        <div class="divider video-divider">
+          <i></i>
+          <b>♥</b>
+          <i></i>
+        </div>
+
+
+        <!-- VIDEO INTRO -->
+
+        <p class="video-subtitle">
+          I made something special for you...<br>
+          so take a moment and watch it. ♡
+        </p>
+
+
+        <!-- VIDEO CARD -->
+
+        <div class="video-card">
+
+          <div
+            class="video-frame"
+            id="videoFrame"
+          >
+
+            <video
+              id="rakhiVideo"
+              controls
+              playsinline
+              preload="metadata"
+              poster="images/video-poster.svg"
+            >
+
+              <source
+                src="images/rakhi-video.mp4"
+                type="video/mp4"
+              >
+
+            </video>
+
+
+            <!-- VIDEO PLACEHOLDER -->
+
+            <div
+              class="video-empty"
+              id="videoEmpty"
+            >
+
+              <div class="video-play">
+                ▶
+              </div>
+
+              <strong>
+                Your Raksha Bandhan Video
+              </strong>
+
+              <span>
+                Add your video here
+              </span>
+
+              <small>
+                images/rakhi-video.mp4
+              </small>
+
+            </div>
+
+          </div>
+
+
+          <!-- VIDEO CARD FOOTER -->
+
+          <div class="video-card-bottom">
+
+            <span>
+              ♡
+            </span>
+
+            <div>
+
+              <strong>
+                For My Sister
+              </strong>
+
+              <small>
+                A little surprise, made with love.
+              </small>
+
+            </div>
+
+            <span>
+              ♡
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <!-- VIDEO CAPTION -->
+
+        <p class="video-caption">
+          Because some <em>memories</em> are better<br>
+          when you can watch them again. ♡
+        </p>
+
+
+        <!-- CONTINUE -->
+
+        <button
+          class="primary-btn video-continue"
+          data-next="memories"
+        >
+          CONTINUE TO OUR MEMORIES <span>♡</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+         MEMORIES SCREEN
+    ========================================= -->
+
+    <section
+      class="screen"
+      id="memories"
+    >
+
+
+      <!-- =======================================
+           MEMORY CAROUSEL
+      ======================================= -->
+
+      <section class="section">
+
+        <h2>
+          Our Beautiful Memories <span>♡</span>
+        </h2>
+
+
+        <!-- DIVIDER -->
+
+        <div class="divider">
+          <i></i>
+          <b>♥</b>
+          <i></i>
+        </div>
+
+
+        <!-- CAROUSEL -->
+
+        <div
+          class="memory-carousel"
+          id="memoryCarousel"
+        >
+
+          <article class="memory-card">
+
+            <img
+              src="images/photo1.jpg"
+              alt=""
+              onerror="this.src='images/placeholder.svg'"
+            >
+
+            <small>
+              01 &nbsp; ♥
+            </small>
+
+          </article>
+
+
+          <article class="memory-card featured">
+
+            <img
+              src="images/photo2.jpg"
+              alt=""
+              onerror="this.src='images/placeholder.svg'"
+            >
+
+            <small>
+              02 &nbsp; ♥
+            </small>
+
+          </article>
+
+
+          <article class="memory-card">
+
+            <img
+              src="images/photo3.jpg"
+              alt=""
+              onerror="this.src='images/placeholder.svg'"
+            >
+
+            <small>
+              03 &nbsp; ♥
+            </small>
+
+          </article>
+
+
+          <article class="memory-card">
+
+            <img
+              src="images/photo4.jpg"
+              alt=""
+              onerror="this.src='images/placeholder.svg'"
+            >
+
+            <small>
+              04 &nbsp; ♥
+            </small>
+
+          </article>
+
+
+          <article class="memory-card">
+
+            <img
+              src="images/photo5.jpg"
+              alt=""
+              onerror="this.src='images/placeholder.svg'"
+            >
+
+            <small>
+              05 &nbsp; ♥
+            </small>
+
+          </article>
+
+        </div>
+
+
+        <!-- CAROUSEL DOTS -->
+
+        <div
+          class="dots"
+          id="dots"
+        ></div>
+
+      </section>
+
+
+      <!-- =======================================
+           QUIZ SECTION
+      ======================================= -->
+
+      <section class="section quiz-section">
+
+        <h2>
+          How Well Do You<br>
+          Know Us? <span>♡</span>
+        </h2>
+
+
+        <!-- DIVIDER -->
+
+        <div class="divider">
+          <i></i>
+          <b>♥</b>
+          <i></i>
+        </div>
+
+
+        <p class="subtitle">
+          A little game about our sibling bond...
+        </p>
+
+
+        <!-- QUIZ CARD -->
+
+        <div
+          class="quiz-card"
+          id="quizCard"
+        >
+
+          <div class="quiz-icon">
+            🫰
+          </div>
+
+          <p id="question">
+            "Hum dono mein se ek dusre ko zyada miss kaun karta hai? 🥹❤️"
+          </p>
+
+
+          <!-- ANSWERS -->
+
+          <div class="answers">
+
+            <button
+              class="answer"
+              data-answer="You"
+            >
+              You
+            </button>
+
+            <button
+              class="answer"
+              data-answer="Me"
+            >
+              Me
+            </button>
+
+          </div>
+
+
+          <!-- NEXT QUESTION -->
+
+          <button
+            class="next-btn"
+            id="nextQuestion"
+            disabled
+          >
+            NEXT
+          </button>
+
+
+          <small id="quizHint">
+            Pick an answer to continue ♥
+          </small>
+
+        </div>
+
+      </section>
+
+
+      
+      <!-- =======================================
+           FINAL SECTION
+      ======================================= -->
+
+      <section class="section final-section">
+
+        <h2>
+          You Know Us So<br>
+          Well! <span>♡</span>
+        </h2>
+
+        <p class="final-message">
+          No matter how much we grow,<br>
+          you'll always be my favourite person to annoy. ❤️
+        </p>
+
+        <button
+          class="primary-btn"
+          id="again"
+        >
+          PLAY AGAIN ♡
+        </button>
+
+      </section>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================================
+       FALLING PETALS
+  ========================================= -->
+
+  <div
+    class="petals"
+    id="petals"
+  ></div>
+
+
+  <!-- =========================================
+       JAVASCRIPT
+  ========================================= -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

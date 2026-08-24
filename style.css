@@ -1,0 +1,750 @@
+/* =========================================
+   ROOT VARIABLES
+========================================= */
+
+:root{
+  --cream:#fff7ef;
+  --cream-2:#fdf0e7;
+  --brown:#5a4038;
+  --pink:#df746f;
+  --pink-soft:#f4b4ac;
+  --gold:#d7b46a;
+  --white:#fffdfb;
+}
+
+
+/* =========================================
+   RESET & BASE
+========================================= */
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  min-height:100vh;
+  background:var(--cream-2);
+  color:var(--brown);
+  font-family:Poppins,sans-serif;
+  overflow-x:hidden;
+}
+
+button{
+  font:inherit;
+  border:0;
+  cursor:pointer;
+}
+
+
+/* =========================================
+   SCREEN SYSTEM
+========================================= */
+
+.screen{
+  display:none;
+  min-height:100vh;
+}
+
+.screen.active{
+  display:block;
+}
+
+
+/* =========================================
+   INTRO SCREEN
+========================================= */
+
+.intro{
+  min-height:100svh;
+  position:relative;
+  text-align:center;
+  padding:42px 18px 55px;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 20% 25%,rgba(255,255,255,.8),transparent 28%),
+    linear-gradient(180deg,#fffaf5,#fbece2);
+}
+
+
+/* =========================================
+   INTRO DECORATION
+========================================= */
+
+.corner-flower{
+  position:absolute;
+  font-size:65px;
+  opacity:.55;
+}
+
+.flower-left{
+  left:-18px;
+  top:55px;
+}
+
+.flower-right{
+  right:-12px;
+  top:75px;
+}
+
+.rakhi{
+  position:absolute;
+  right:18px;
+  top:95px;
+  font-size:54px;
+  filter:drop-shadow(0 5px 8px #d7b46a66);
+}
+
+
+/* =========================================
+   INTRO PORTRAIT
+========================================= */
+
+.portrait-wrap{
+  width:155px;
+  height:155px;
+  margin:45px auto 22px;
+  border-radius:50%;
+  padding:7px;
+  background:#fff;
+  border:3px solid var(--gold);
+  box-shadow:0 10px 30px #8c624522;
+}
+
+.portrait-wrap img,
+.portrait-wrap .photo-placeholder{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center 5%;
+}
+
+.photo-placeholder{
+  display:none;
+  place-items:center;
+  background:#f8dfd8;
+  font-size:45px;
+}
+
+
+/* =========================================
+   INTRO TYPOGRAPHY
+========================================= */
+
+.hey{
+  font:500 55px/1 "Cormorant Garamond",serif;
+}
+
+.name{
+  font:600 34px/1.05 "Dancing Script",cursive;
+  color:var(--pink);
+  margin:8px 0 30px;
+}
+
+.name span{
+  font:32px Poppins;
+}
+
+.title-rakhi{
+  margin:0 auto 28px;
+  max-width:310px;
+  position:relative;
+}
+
+.title-rakhi small{
+  letter-spacing:6px;
+  font-size:11px;
+}
+
+.title-rakhi strong{
+  display:block;
+  font:600 48px/.78 "Cormorant Garamond",serif;
+  color:#c94e52;
+  letter-spacing:-1px;
+}
+
+.title-rakhi em{
+  font-style:normal;
+  color:#d48c25;
+}
+
+.title-rakhi span{
+  color:var(--pink);
+  font-size:25px;
+}
+
+.intro-line{
+  font-size:18px;
+  line-height:1.8;
+  margin-bottom:22px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.primary-btn,
+.next-btn{
+  width:min(92%,560px);
+  padding:17px;
+  border-radius:999px;
+  background:linear-gradient(90deg,#efaaa2,#e9928c);
+  color:#fff;
+  letter-spacing:3px;
+  box-shadow:0 12px 25px #c9787033;
+}
+
+.music-pill{
+  display:block;
+  width:min(92%,560px);
+  margin:0 auto 14px;
+  padding:16px 20px;
+  border-radius:999px;
+  color:#bf625e;
+  background:#fff;
+  border:1px solid #e4c98f;
+  box-shadow:0 7px 20px #c08b5930;
+}
+
+
+/* =========================================
+   COMMON SECTION
+========================================= */
+
+.section{
+  position:relative;
+  padding:70px 16px 80px;
+  text-align:center;
+  overflow:hidden;
+}
+
+.section:nth-child(odd){
+  background:#fff7f0;
+}
+
+.section:nth-child(even){
+  background:#fceee5;
+}
+
+h2{
+  font:500 42px/1.08 "Cormorant Garamond",serif;
+}
+
+h2 span{
+  font-family:Poppins;
+  color:var(--pink);
+  font-size:.75em;
+}
+
+.divider{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  margin:17px 0 30px;
+}
+
+.divider i{
+  width:85px;
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold));
+}
+
+.divider i:last-child{
+  transform:rotate(180deg);
+}
+
+.divider b{
+  font-size:15px;
+  color:var(--pink);
+}
+
+.subtitle{
+  font-size:16px;
+  line-height:1.7;
+  margin-bottom:28px;
+  color:#80645d;
+}
+
+
+/* =========================================
+   MEMORY CAROUSEL
+========================================= */
+
+.memory-carousel{
+  display:flex;
+  gap:18px;
+  overflow-x:auto;
+  padding:10px 2px 25px;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:none;
+}
+
+.memory-carousel::-webkit-scrollbar{
+  display:none;
+}
+
+.memory-card{
+  flex:0 0 78%;
+  background:#fff;
+  border:1px solid #ead6aa;
+  border-radius:28px;
+  padding:13px;
+  scroll-snap-align:center;
+  box-shadow:0 15px 35px #7c543018;
+}
+
+.memory-card img{
+  width:100%;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  border-radius:20px;
+  display:block;
+  background:#f4ded5;
+}
+
+.memory-card small{
+  display:block;
+  font-size:17px;
+  letter-spacing:4px;
+  padding:13px 0 4px;
+}
+
+.dots{
+  display:flex;
+  justify-content:center;
+  gap:9px;
+}
+
+.dots span{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:#e6d19a;
+}
+
+.dots span.active{
+  width:32px;
+  border-radius:20px;
+  background:var(--pink);
+}
+
+
+/* =========================================
+   QUIZ SECTION
+========================================= */
+
+.quiz-card{
+  width:min(100%,620px);
+  margin:auto;
+  padding:35px 24px;
+  background:#fffaf8;
+  border:1px solid #ead8ad;
+  border-radius:32px;
+  box-shadow:0 18px 40px #825b4520;
+}
+
+.quiz-icon{
+  width:78px;
+  height:78px;
+  margin:auto;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#fbe7e5;
+  font-size:38px;
+}
+
+.quiz-card>p{
+  font:500 30px/1.25 "Cormorant Garamond",serif;
+  margin:25px 0;
+}
+
+.answers{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+.answer{
+  min-height:145px;
+  border:1px solid #ead8ad;
+  border-radius:25px;
+  background:#fff;
+  color:var(--brown);
+  font-size:25px;
+  transition:.25s;
+}
+
+.answer.selected{
+  background:#f9e3e1;
+  border-color:var(--pink);
+  transform:translateY(-4px);
+}
+
+.next-btn{
+  margin-top:25px;
+  background:#fff;
+  color:#b9a49a;
+  border:1px solid #ead8ad;
+  box-shadow:none;
+}
+
+.next-btn.ready{
+  background:#efaaa2;
+  color:white;
+  border:0;
+}
+
+.quiz-card small{
+  display:block;
+  margin-top:20px;
+  color:#8a7068;
+}
+
+
+/* =========================================
+   FINAL SECTION
+========================================= */
+
+.final-section{
+  min-height:80svh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.final-message{
+  font:500 27px/1.5 "Cormorant Garamond",serif;
+  margin:35px 0;
+}
+
+
+/* =========================================
+   FALLING PETALS
+========================================= */
+
+.petals{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:20;
+  overflow:hidden;
+}
+
+.petal{
+  position:absolute;
+  top:-30px;
+  animation:fall linear forwards;
+  color:#efb1a9;
+  font-size:16px;
+}
+
+@keyframes fall{
+  to{
+    transform:translate3d(var(--x),110vh,0) rotate(360deg);
+  }
+}
+
+
+/* =========================================
+   PREMIUM LOCAL VIDEO SECTION
+========================================= */
+
+.video-section{
+  min-height:100svh;
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+  padding:72px 16px 80px;
+  background:
+    radial-gradient(circle at 50% 18%,rgba(255,255,255,.72),transparent 30%),
+    linear-gradient(180deg,#fffaf5 0%,#fceee5 100%);
+}
+
+.video-content{
+  width:min(100%,680px);
+  margin:auto;
+  position:relative;
+  z-index:2;
+}
+
+.video-kicker{
+  color:#b18b50;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:5px;
+  margin-bottom:17px;
+}
+
+.video-heading{
+  font-size:45px;
+  color:#5d443d;
+}
+
+.video-heading em{
+  font-family:"Dancing Script",cursive;
+  font-style:normal;
+  color:#dc716d;
+  font-size:1.08em;
+}
+
+.video-divider{
+  margin-bottom:20px;
+}
+
+.video-subtitle{
+  color:#765d55;
+  font-size:16px;
+  line-height:1.8;
+  margin-bottom:28px;
+}
+
+
+/* =========================================
+   VIDEO CARD
+========================================= */
+
+.video-card{
+  width:92%;
+  max-width:400px;
+  margin:0 auto;
+  padding:11px;
+  border:1px solid #e2ca92;
+  border-radius:30px;
+  background:rgba(255,255,255,.72);
+  box-shadow:0 20px 50px rgba(100,67,48,.14);
+  backdrop-filter:blur(12px);
+}
+
+.video-frame{
+  position:relative;
+  width:100%;
+  aspect-ratio:9/16;
+  overflow:hidden;
+  border-radius:22px;
+  background:#000;
+}
+
+.video-frame video{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:#000;
+}
+
+/* =========================================
+   VIDEO EMPTY STATE
+========================================= */
+
+.video-empty{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  color:#fff8f1;
+  background:
+    radial-gradient(circle at center,rgba(226,190,126,.13),transparent 35%),
+    linear-gradient(135deg,#4b302d,#2b1b1a);
+  pointer-events:none;
+}
+
+.video-empty.hidden{
+  display:none;
+}
+
+.video-play{
+  width:72px;
+  height:72px;
+  border:1px solid #e4c77e;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  padding-left:4px;
+  color:#f1d58d;
+  font-size:23px;
+  box-shadow:0 0 28px rgba(231,194,108,.16);
+}
+
+.video-empty strong{
+  font:500 28px "Cormorant Garamond",serif;
+}
+
+.video-empty span{
+  font-size:13px;
+  color:#eadbd4;
+}
+
+.video-empty small{
+  font-size:11px;
+  color:#d0bcb4;
+}
+
+
+/* =========================================
+   VIDEO CARD FOOTER
+========================================= */
+
+.video-card-bottom{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:18px 8px 8px;
+  color:#df746f;
+}
+
+.video-card-bottom>span{
+  font-size:20px;
+}
+
+.video-card-bottom div{
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+
+.video-card-bottom strong{
+  font:600 24px "Cormorant Garamond",serif;
+  color:#654b43;
+}
+
+.video-card-bottom small{
+  font-size:11px;
+  color:#8b7067;
+}
+
+
+/* =========================================
+   VIDEO CAPTION & NAVIGATION
+========================================= */
+
+.video-caption{
+  color:#604841;
+  font-size:21px;
+  line-height:1.8;
+  margin:36px 0 26px;
+}
+
+.video-caption em{
+  color:#dc716d;
+  font-style:normal;
+}
+
+.video-continue{
+  text-decoration:none;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transform:translateX(16px);
+}
+
+
+/* =========================================
+   VIDEO DECORATION
+========================================= */
+
+.video-decor{
+  position:absolute;
+  color:#efaaa0;
+  opacity:.35;
+  font-size:80px;
+  line-height:1;
+}
+
+.video-decor-left{
+  left:-38px;
+  top:115px;
+}
+
+.video-decor-right{
+  right:-42px;
+  bottom:110px;
+  transform:rotate(180deg);
+}
+
+
+/* =========================================
+   DESKTOP RESPONSIVE
+========================================= */
+
+@media(min-width:700px){
+
+  .intro{
+    padding-top:70px;
+  }
+
+  .portrait-wrap{
+    width:180px;
+    height:180px;
+  }
+
+  .memory-card{
+    flex-basis:330px;
+  }
+
+  h2{
+    font-size:54px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media(max-width:420px){
+
+  .video-section{
+    padding-top:58px;
+  }
+
+  .video-heading{
+    font-size:39px;
+  }
+
+  .video-subtitle{
+    font-size:15px;
+  }
+    .video-card{
+    width:92%;
+    max-width:390px;
+    margin:0 auto;
+  }
+
+  .video-frame{
+    width:100%;
+    aspect-ratio:9/16;
+  }
+  
+  .video-card-bottom strong{
+    font-size:21px;
+  }
+
+  .video-caption{
+    font-size:19px;
+  }
+
+}
+
+
+/* =========================================
+   NAVIGATION SAFETY
+========================================= */
+
+.screen.active{
+  display:block!important;
+}
