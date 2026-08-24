@@ -1,0 +1,16 @@
+VIDEO SECTION SETUP
+
+Put your own video here:
+images/rakhi-video.mp4
+
+No YouTube, no external video link is used.
+
+The website will automatically load the local MP4.
+If the MP4 is not present, the premium placeholder is shown.
+
+Recommended:
+- MP4
+- H.264 video
+- Keep the file reasonably compressed for mobile
+
+Do not rename the file unless you also change the <source> path in index.html.
